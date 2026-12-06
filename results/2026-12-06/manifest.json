@@ -1,0 +1,13 @@
+{
+  "kit_version": "0.1.0",
+  "seed": 1206,
+  "read_words": 60000,
+  "xl_words": null,
+  "tasks": [
+    "READ",
+    "VIEW",
+    "CODE-S",
+    "CODE-M",
+    "PROBE"
+  ]
+}

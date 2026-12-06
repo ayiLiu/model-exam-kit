@@ -1,0 +1,20 @@
+{
+  "claude-sonnet": {
+    "cmd": ["claude", "-p", "{prompt}", "--model", "sonnet", "--output-format", "json",
+            "--permission-mode", "acceptEdits", "--allowedTools", "Bash(python:*)",
+            "--disallowedTools", "Agent", "--setting-sources", "project",
+            "--strict-mcp-config", "--no-session-persistence"],
+    "report_from": "json:result",
+    "fail_json_path": "is_error"
+  },
+  "agy-hydrogen": {
+    "cmd": ["agy", "-p", "{prompt}", "--model", "gemini-4-hydrogen-medium", "--sandbox", "--output-format", "json"],
+    "report_from": "json:response",
+    "fail_json_path": "finished_reason"
+  },
+  "agy-neon": {
+    "cmd": ["agy", "-p", "{prompt}", "--model", "gemini-4-neon-medium", "--sandbox", "--output-format", "json"],
+    "report_from": "json:response",
+    "fail_json_path": "finished_reason"
+  }
+}

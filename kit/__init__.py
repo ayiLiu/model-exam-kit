@@ -1,0 +1,3 @@
+"""Exam kit harness package."""
+
+KIT_VERSION = "0.1.0"
